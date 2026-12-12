@@ -22,17 +22,20 @@ namespace Tyuiu.GusevaAS.Sprint2.Task4.V28
             Console.WriteLine("*  значение переменных x, y с клавиатуры.                                 *");
             Console.WriteLine("***************************************************************************");
 
-            Console.Write("Введите значение x: ");
+            Console.Write("Введите значение переменной X: ");
             double x = Convert.ToDouble(Console.ReadLine());
 
-            Console.Write("Введите значение y: ");
+            Console.Write("Введите значение переменной Y: ");
             double y = Convert.ToDouble(Console.ReadLine());
 
+            Console.WriteLine();
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");
             Console.WriteLine("***************************************************************************");
 
-            Console.WriteLine("z = " + ds.Calculate(x, y));
+            double res = ds.Calculate(x, y);
+
+            Console.WriteLine("Значение функции = " + res);
             Console.ReadLine();
         }
     }
