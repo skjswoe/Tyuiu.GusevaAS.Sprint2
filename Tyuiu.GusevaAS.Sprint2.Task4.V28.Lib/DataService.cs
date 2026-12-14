@@ -1,4 +1,5 @@
-﻿using tyuiu.cources.programming.interfaces.Sprint2;
+﻿using System;
+using tyuiu.cources.programming.interfaces.Sprint2;
 
 namespace Tyuiu.GusevaAS.Sprint2.Task4.V28.Lib
 {
@@ -6,11 +7,11 @@ namespace Tyuiu.GusevaAS.Sprint2.Task4.V28.Lib
     {
         public double Calculate(double x, double y)
         {
-            double z;
-            z = (x < y * 2 - 10)
+            double z = (x < y * 2 - 10)
                 ? Math.Pow(1 + (y + 2) / (x * x), x)
-                : (2 * x * x - Math.Pow(Math.Cos(y), 2) + 12) / (y * y - Math.Sin(x * x) + 9);
+                : (2 * x * x - Math.Cos(y * y) + 12) / (y * y - Math.Sin(x * x) + 9);
 
             return Math.Round(z, 3);
         }
+    }
 }

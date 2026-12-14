@@ -12,20 +12,20 @@ namespace Tyuiu.GusevaAS.Sprint2.Task4.V28.Test
 
             double x = 1;
             double y = 10;
-            double wait = 21.0;
+            double wait = 13.0;
 
             double res = ds.Calculate(x, y);
             Assert.AreEqual(wait, res);
         }
 
         [TestMethod]
-        public void ValidCondition2()
+        public void TestMethod2()
         {
             DataService ds = new DataService();
 
             double x = 10;
             double y = 5;
-            double wait = -4.167;
+            double wait = 6.115;
 
             double res = ds.Calculate(x, y);
             Assert.AreEqual(wait, res);
